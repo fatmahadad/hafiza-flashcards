@@ -1,5 +1,7 @@
 # Hafiza — حافظة
 
+![hafiza-flashcards screenshot](screenshot.png)
+
 A flashcard app that keeps bringing back the cards you missed until every one of them sticks.
 
 - **Tech:** Flutter, Dart
